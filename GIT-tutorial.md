@@ -4,7 +4,7 @@ At first we **must** do two command -
 *Add username in GIT configuration:*  
 `git config --global user.name "YOUR_USERNAME"`   
  
-*Add username in GIT configuration*   
+*Add email in GIT configuration*   
 `git config --global user.email "YOUR_EMAIL"`   
      
 **After:**
